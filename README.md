@@ -172,18 +172,26 @@ Rajarata University of Sri Lanka
 
 ---
 
-## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dinushishashikala&show_icons=true&theme=tokyonight)
+## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dinushishashikala&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dinushishashikala&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinushishashikala&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Dinushishashikala&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL
-- Portfolio: Add your portfolio website URL
+- LinkedIn: www.linkedin.com/in/dinushi-shashikala-5a604b31a
+- Portfolio: 
 
 ---
 
