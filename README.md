@@ -80,7 +80,9 @@ An AI-powered mobile application designed to identify oil palm fruit maturity an
 
 **Technologies:** Python, TensorFlow, React Native, FastAPI, SQLite and Swagger UI.
 
-<!-- Add GitHub repository and LinkedIn project post links here -->
+
+[View PalmGuru QA Portfolio](https://github.com/Dinushishashikala/PalmGuru-QA-Portfolio)
+
 
 ### 02. Vehicle Rental Application and API Testing
 
