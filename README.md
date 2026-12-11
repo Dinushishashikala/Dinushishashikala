@@ -173,11 +173,18 @@ Rajarata University of Sri Lanka
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dinushishashikala&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dinushishashikala&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dinushishashikala&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dinushishashikala&theme=tokyonight" />
+</p>
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dinushishashikala&theme=tokyonight" />
 </p>
 
 ## 🔥 GitHub Contribution Streak
@@ -185,6 +192,7 @@ Rajarata University of Sri Lanka
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Dinushishashikala&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 
